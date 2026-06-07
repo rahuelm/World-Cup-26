@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Specsavers Nelson World Cup 2026 Sweepstake</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+</head>
+<body>
+<header>
+<h1>🏆 Specsavers Nelson World Cup 2026 Sweepstake</h1>
+<p id="meta"></p>
+</header>
+
+<section class="panel">
+<h3>Participants (12 names, one per line)</h3>
+<textarea id="participants">Participant 1
+Participant 2
+Participant 3
+Participant 4
+Participant 5
+Participant 6
+Participant 7
+Participant 8
+Participant 9
+Participant 10
+Participant 11
+Participant 12</textarea>
+</section>
+
+<section class="controls">
+<button onclick="generateDraw()">🎲 Generate Draw</button>
+<button onclick="revealNext()">▶️ Reveal Next</button>
+<button onclick="toggleAuto()">⏯ Auto Play</button>
+<button onclick="downloadJPG()">📸 JPG</button>
+<button onclick="downloadPNG()">🖼 PNG</button>
+<button onclick="toggleSound()">🔊 Sound</button>
+<button onclick="saveDraw()">💾 Save</button>
+<button onclick="loadDraw()">📂 Load</button>
+</section>
+
+<div id="results"></div>
+
+<audio id="beep">
+<source src="data:audio/wav;base64,UklGRlQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YTAAAAA=">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>

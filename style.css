@@ -1,0 +1,11 @@
+
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#006644,#002b5c);color:white}
+header{text-align:center;padding:20px}
+.panel,.controls{text-align:center;padding:10px}
+textarea{width:340px;height:220px}
+button{padding:10px 14px;margin:4px;border:none;border-radius:8px;cursor:pointer}
+#results{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:15px;padding:20px}
+.card{background:white;color:black;border-radius:16px;padding:15px;opacity:0;transform:translateY(20px);transition:.5s}
+.card.show{opacity:1;transform:translateY(0)}
+.team{padding:4px 0}
+.complete{font-size:40px;text-align:center;padding:20px}
